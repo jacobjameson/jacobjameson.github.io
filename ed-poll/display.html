@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>What is your prior? | Jacob Jameson</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="config.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body data-view="display">
+    <main class="projection">
+      <h1>What is your prior?</h1>
+      <div id="setup" class="setup" hidden></div>
+      <div class="context">
+        <div>
+          <p><b>Mayo Clinic Arizona</b></p>
+          <p class="muted median">Median ED stay: 225 minutes</p>
+        </div>
+        <svg
+          viewBox="0 0 460 85"
+          role="img"
+          aria-label="Middle half of ED stays: 154 to 308 minutes; median 225 minutes"
+        >
+          <line
+            x1="35"
+            y1="35"
+            x2="425"
+            y2="35"
+            stroke="#d9d9df"
+            stroke-width="2"
+          />
+          <rect
+            x="95"
+            y="22"
+            width="252"
+            height="26"
+            fill="#1434A4"
+            fill-opacity=".08"
+          />
+          <path d="M95 20V50M347 20V50" stroke="#6e6e73" />
+          <line
+            x1="211"
+            y1="14"
+            x2="211"
+            y2="57"
+            stroke="#1434A4"
+            stroke-width="2"
+          />
+          <text x="95" y="76" text-anchor="middle" fill="#6e6e73">154</text>
+          <text x="211" y="76" text-anchor="middle" fill="#1434A4">225</text>
+          <text x="347" y="76" text-anchor="middle" fill="#6e6e73">
+            308 min
+          </text>
+        </svg>
+        <p class="small muted">Middle 50% of stays<br />Descriptive sample</p>
+      </div>
+      <div class="comparison">
+        <div>Same patient</div>
+        <span aria-hidden="true">→</span>
+        <div><b>Physician A</b><br /><span>Sequences imaging</span></div>
+        <div><b>Physician B</b><br /><span>Batches imaging</span></div>
+      </div>
+      <p class="question">
+        For patients whose imaging strategy depends on the physician, how much
+        would batching change ED length of stay?
+      </p>
+      <p id="session-name" class="session-name"></p>
+      <div class="projection-grid">
+        <div>
+          <div id="waiting" class="waiting">
+            <span id="response-count" class="count">0 responses</span>
+            <p>Scan to record your prediction.</p>
+            <p class="muted small">
+              The distribution appears when voting closes.
+            </p>
+          </div>
+          <section id="closed" hidden>
+            <p id="count" class="muted"></p>
+            <div class="chart-region" id="chart"></div>
+            <p id="estimate-note" class="muted small" hidden>
+              2SLS estimate for patients whose imaging strategy changes with the
+              assigned physician.
+            </p>
+          </section>
+        </div>
+        <div class="qr">
+          <img src="qr.png" alt="Scan to join the poll" />
+          <p>Scan to vote</p>
+          <p class="muted">jacobjameson.com/ed-poll</p>
+        </div>
+      </div>
+      <p id="message" class="message muted" aria-live="polite">Connecting…</p>
+      <footer class="footer">
+        <span>Jacob Jameson · Discretionary Image Batching</span>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,2 +1,8 @@
 /.quarto/
 .Rproj.user
+
+# Local poll development state and private presenter credentials
+_poll-backend/node_modules/
+_poll-backend/.wrangler/
+_poll-backend/.dev.vars*
+_poll-backend/.env*

@@ -1,0 +1,17 @@
+{
+  "name": "jacob-ed-poll",
+  "main": "index.mjs",
+  "compatibility_date": "2026-10-11",
+  "vars": {
+    "ALLOWED_ORIGINS": "https://jacobjameson.com,https://www.jacobjameson.com,https://jacobjameson.github.io",
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "jacob-ed-poll",
+      "database_id": "c1949d0e-14bf-452d-80de-69c074a40511",
+      "migrations_dir": "migrations",
+    },
+  ],
+  "account_id": "3b3d34eff8714a28dd142f76993155e0",
+}

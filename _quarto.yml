@@ -5,6 +5,7 @@ project:
     - CNAME
     - "Data/**"
     - "images/**"
+    - "ed-poll/**"
 
 website:
   # Open Graph / Social Sharing

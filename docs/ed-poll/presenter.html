@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Audience predictions | Jacob Jameson</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="config.js"></script>
+    <script type="module" src="app.js"></script>
+  </head>
+  <body data-view="manage">
+    <main>
+      <h1>Audience predictions</h1>
+      <div id="setup" class="setup" hidden></div>
+      <section id="login" class="login">
+        <p class="muted">
+          Enter your private presenter passcode. Audience members do not need an
+          account or passcode.
+        </p>
+        <form id="login-form">
+          <label for="password">Presenter passcode</label>
+          <p>
+            <input
+              id="password"
+              type="password"
+              autocomplete="current-password"
+              required
+            />
+          </p>
+          <button class="primary" type="submit">Open controls</button>
+        </form>
+      </section>
+      <section id="controls" hidden>
+        <p class="muted">
+          Collect predictions, close voting, then reveal the estimate at your
+          main results.
+        </p>
+        <form id="new-session" class="entry">
+          <label for="name">Session name</label
+          ><input
+            id="name"
+            type="text"
+            maxlength="100"
+            value="Practice session"
+            required
+          /><button class="primary" type="submit">Start new session</button
+          ><button id="logout" type="button" class="logout">
+            Lock controls
+          </button>
+        </form>
+        <p class="small muted">
+          A new session closes the previous one and preserves its responses. The
+          slide’s QR opens the newest session.
+        </p>
+        <div id="sessions" class="sessions"></div>
+      </section>
+      <p id="message" class="message muted" aria-live="polite"></p>
+      <footer class="footer">
+        <span>Jacob Jameson · Discretionary Image Batching</span
+        ><a href="index.html">Audience view</a>
+      </footer>
+    </main>
+  </body>
+</html>
