@@ -48,7 +48,10 @@ function drawChart(data) {
   const container = $("chart");
   if (!container) return;
   const width = Math.max(280, container.clientWidth),
-    height = 330,
+    height =
+      view === "display"
+        ? Math.max(230, Math.min(330, window.innerHeight - 330))
+        : 330,
     left = 56,
     right = 20,
     top = 54,
@@ -80,7 +83,7 @@ function drawChart(data) {
           `<text x="${x(t)}" y="${height - bottom + 25}" text-anchor="${t === -75 ? "start" : t === 150 ? "end" : "middle"}">${t > 0 ? "+" : ""}${t}%</text>`,
       )
       .join("") +
-    `<text x="${left - 12}" y="${y(0) + 5}" text-anchor="end">0</text><text x="${left - 12}" y="${y(max) + 5}" text-anchor="end">${max}</text><text transform="translate(15 165) rotate(-90)" text-anchor="middle">Responses</text><text x="${(left + width - right) / 2}" y="${height - 10}" text-anchor="middle">${width < 500 ? "Change in ED LOS (%)" : "Change in ED length of stay from batching"}</text>`;
+    `<text x="${left - 12}" y="${y(0) + 5}" text-anchor="end">0</text><text x="${left - 12}" y="${y(max) + 5}" text-anchor="end">${max}</text><text transform="translate(15 ${(top + height - bottom) / 2}) rotate(-90)" text-anchor="middle">Responses</text><text x="${(left + width - right) / 2}" y="${height - 10}" text-anchor="middle">${width < 500 ? "Change in ED LOS (%)" : "Change in ED length of stay from batching"}</text>`;
   const actual = Number.isFinite(data.estimate)
     ? `<line x1="${x(data.estimate)}" x2="${x(data.estimate)}" y1="${top - 10}" y2="${height - bottom}" stroke="#1434A4" stroke-width="3"/><text class="estimate-text" x="${width < 500 ? left + 4 : x(data.estimate)}" y="28" text-anchor="${width < 500 ? "start" : "middle"}">Paper estimate: +${data.estimate}%</text>`
     : "";
@@ -109,6 +112,7 @@ async function refreshPoll() {
         saved === null ? "" : `Recorded: ${percent(saved)}.`;
     }
     current = data;
+    document.body.classList.toggle("results", data.state !== "open");
     $("session-name").textContent = data.name;
     say("");
     if (view === "vote") {

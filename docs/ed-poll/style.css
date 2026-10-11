@@ -362,3 +362,41 @@ input[type="text"] {
     font-size: 20px;
   }
 }
+
+/* Keep the projected distribution within the screen after voting closes. */
+.projection {
+  padding: 28px 36px;
+}
+.projection h1 {
+  margin-bottom: 24px;
+}
+.projection .context {
+  margin-bottom: 18px;
+}
+.projection .comparison {
+  padding: 14px 0;
+  margin: 18px 0;
+}
+.projection .question {
+  margin: 18px 0 24px;
+}
+.projection .waiting {
+  padding: 20px 0;
+  min-height: 170px;
+}
+.projection .footer {
+  margin-top: 20px;
+}
+.results .projection .context,
+.results .projection .comparison {
+  display: none;
+}
+.results .projection .question {
+  font-size: 22px;
+  margin: 16px 0 24px;
+}
+@media (max-width: 700px) {
+  .projection {
+    padding: 28px 22px;
+  }
+}
