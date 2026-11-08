@@ -10,10 +10,37 @@ format:
 <div class="teaching-layout">
 <header class="teaching-header">
 <h1 id="teaching-title">Teaching</h1>
+<div class="teaching-header-content">
 <div class="teaching-intro">
-I began teaching in a Philadelphia summer credit-recovery program after undergrad and later spent two years as a middle school math teacher in New Haven, CT through Teach For America. During that time, I served as 8th Grade Chair and consulted on math curriculum for Achievement First. I love teaching and enjoy making quantitative and computational ideas accessible to a wide range of students.
+<p>I began my career teaching seventh and eighth grade mathematics in New Haven through Teach For America. Since then, I have taught students at nearly every stage of training, from undergraduates to doctoral students, physicians, and practicing researchers. My teaching spans economics, game theory, decision science, and machine learning, with students from both technical and nontechnical backgrounds.</p>
 
-I am fortunate to have been recognized with several teaching awards by the Harvard Kennedy School. While not confirmed, I believe I also hold the record for most courses taught as a teaching fellow at Harvard Kennedy School. 
+<p>I care deeply about helping students see themselves as capable of quantitative work. I build abstract concepts from concrete examples, scaffold assignments so students can recognize their progress, and connect coursework to real decisions and professional practice. I want students to leave with both the confidence to work through challenging ideas and the habits to produce clear, reproducible analysis.</p>
+</div>
+
+```{=html}
+<section class="teaching-stories" aria-labelledby="teaching-stories-heading">
+<h2 id="teaching-stories-heading" class="no-anchor">Harvard Center for Health Decision Science</h2>
+<div class="teaching-stories-grid">
+<a class="teaching-story" href="https://chds.hsph.harvard.edu/jameson-wins-teaching-award-again/">
+<img src="images/teaching/teaching-award-2026.png" alt="Portrait of Jacob Jameson" width="96" height="96">
+<div class="teaching-story-copy">
+<time datetime="2026-06-24">June 2026</time>
+<h3 class="no-anchor">Jameson Wins Teaching Award Again</h3>
+<span class="teaching-story-link">Read article <span aria-hidden="true">↗</span></span>
+</div>
+</a>
+<a class="teaching-story" href="https://chds.hsph.harvard.edu/jameson-wins-student-teaching-award/">
+<img src="images/teaching/teaching-award-2024.jpg" alt="Jacob Jameson holding his teaching award" width="96" height="96">
+<div class="teaching-story-copy">
+<time datetime="2024-06-04">June 2024</time>
+<h3 class="no-anchor">Jameson Wins Student Teaching Awards</h3>
+<span class="teaching-story-link">Read article <span aria-hidden="true">↗</span></span>
+</div>
+</a>
+</div>
+</section>
+```
+
 </div>
 </header>
 
@@ -39,8 +66,32 @@ I am fortunate to have been recognized with several teaching awards by the Harva
 </section>
 
 
+<section class="teaching-section" aria-labelledby="teaching-leadership-heading">
+<h2 id="teaching-leadership-heading">Leadership</h2>
+<div class="teaching-section-content">
+<div class="t-grid">
+
+<div class="t-cell">
+<div class="t-cell-title">Short Course Co-Chair</div>
+<div class="t-cell-sub"><span class="t-sub">Society for Medical Decision Making Annual Meeting</span><span class="t-sep">·</span><span class="t-cell-yrs">2026–2027</span></div>
+</div>
+
+<div class="t-cell">
+<div class="t-cell-title"><a href="https://smdm.org/special-interest-groups/" target="_blank" rel="noopener">Chair, Teaching Interest Group</a></div>
+<div class="t-cell-sub"><span class="t-sub">Society for Medical Decision Making</span><span class="t-sep">·</span><span class="t-cell-yrs">2026–present</span></div>
+</div>
+
+<div class="t-cell">
+<div class="t-cell-title">Organizing Team, Teaching Statistics in the Age of Agentic AI</div>
+<div class="t-cell-sub"><span class="t-sub">Harvard Kennedy School Workshop</span><span class="t-sep">·</span><span class="t-cell-yrs">2026</span></div>
+</div>
+
+</div>
+</div>
+</section>
+
 <section class="teaching-section" aria-labelledby="instructor-of-record">
-<h2 id="instructor-of-record">Instructor of record</h2>
+<h2 id="instructor-of-record">Instructor</h2>
 <div class="teaching-section-content">
 <div class="t-grid">
 
@@ -136,10 +187,6 @@ I am fortunate to have been recognized with several teaching awards by the Harva
 <h2 id="workshops">Workshops</h2>
 <div class="teaching-section-content">
 <div class="t-grid">
-<div class="t-cell">
-<div class="t-cell-title">Short Courses Co-Chair</div>
-<div class="t-cell-sub"><span class="t-sub">Society for Medical Decision Making</span><span class="t-sep">·</span><span class="t-cell-yrs">2026–2027</span></div>
-</div>
 <div class="t-cell">
 <div class="t-cell-title">Build Your Own RA (Research Agent): Introduction to Agentic Coding and Custom Research Workflows</div>
 <div class="t-cell-sub"><span class="t-sub">Society for Medical Decision Making</span><span class="t-sep">·</span><span class="t-cell-yrs">2026</span><span class="t-role">instructor</span></div>
