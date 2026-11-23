@@ -54,17 +54,15 @@ page-layout: full
 
 </section>
 
-<aside class="home-news-rail" aria-labelledby="talks-heading news-heading">
-<h2 class="home-news-heading" id="talks-heading">Upcoming talks</h2>
-
-<article class="home-news-entry">
-<time class="home-news-date" datetime="2026-11-22">November 22, 2026 · San Francisco</time>
-<p>Presenting my job market paper at the <a href="https://decisionsciences.org/conference/2026-annual-conference/2026-annual-conference-main-page/">Decision Sciences Institute Annual Conference</a>, session “Sustainability and Corporate Social Responsibility: Responsible HR and AI Implementation,” 10:00–11:30 AM, Marriott Marquis, Sierra C.</p>
-</article>
-
+<aside class="home-news-rail" aria-labelledby="news-heading">
 <h2 class="home-news-heading" id="news-heading">Recent updates</h2>
 
 <div class="home-news-scroll">
+
+<article class="home-news-entry">
+<time class="home-news-date" datetime="2026-11">November 2026</time>
+<p>Presented my job market paper at the <a href="https://decisionsciences.org/conference/2026-annual-conference/2026-annual-conference-main-page/">Decision Sciences Institute Annual Conference</a> in San Francisco.</p>
+</article>
 
 <article class="home-news-entry">
 <time class="home-news-date" datetime="2026-11">November 2026</time>
