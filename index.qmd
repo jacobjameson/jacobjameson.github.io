@@ -54,17 +54,15 @@ page-layout: full
 
 </section>
 
-<aside class="home-news-rail" aria-labelledby="talks-heading news-heading">
-<h2 class="home-news-heading" id="talks-heading">Upcoming talks</h2>
-
-<article class="home-news-entry">
-<time class="home-news-date" datetime="2026-12-04">December 4, 2026 · Online</time>
-<p>Presenting “The Impact of Batching Advanced Imaging Tests in Emergency Departments” at the INFORMS Health Applications Society Job Market Flash Talk Showcase. The session runs 2:00–3:00 p.m. ET. <a href="https://us06web.zoom.us/webinar/register/WN_5qgXETI8RPOYWFFp_yDXIQ#/registration">Register on Zoom</a>.</p>
-</article>
-
+<aside class="home-news-rail" aria-labelledby="news-heading">
 <h2 class="home-news-heading" id="news-heading">Recent updates</h2>
 
 <div class="home-news-scroll">
+
+<article class="home-news-entry">
+<time class="home-news-date" datetime="2026-12">December 2026</time>
+<p>Presented “The Impact of Batching Advanced Imaging Tests in Emergency Departments” at the INFORMS Health Applications Society Job Market Flash Talk Showcase.</p>
+</article>
 
 <article class="home-news-entry">
 <time class="home-news-date" datetime="2026-11">November 2026</time>
