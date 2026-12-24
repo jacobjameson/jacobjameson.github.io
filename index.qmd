@@ -61,6 +61,11 @@ page-layout: full
 
 <article class="home-news-entry">
 <time class="home-news-date" datetime="2026-12">December 2026</time>
+<p>New paper published in <em>American Journal of Men’s Health</em>: <a href="https://doi.org/10.1177/15579883261519950">Associations of Male Gender Expressivity in Adolescence and Young Adulthood with Cardiovascular Health in Mid-Adulthood</a>.</p>
+</article>
+
+<article class="home-news-entry">
+<time class="home-news-date" datetime="2026-12">December 2026</time>
 <p>Presented “The Impact of Batching Advanced Imaging Tests in Emergency Departments” at the INFORMS Health Applications Society Job Market Flash Talk Showcase.</p>
 </article>
 

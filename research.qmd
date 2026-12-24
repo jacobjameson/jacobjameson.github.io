@@ -5,6 +5,7 @@ page-layout: full
 format:
   html:
     toc: false
+    anchor-sections: false
 ---
 
 <div class="research-layout">
@@ -41,6 +42,15 @@ format:
 <h2 id="publications">Publications</h2>
 
 <div class="pub-list">
+
+<article class="pub-item">
+<div class="pub-body">
+<h3 class="pub-title"><a href="https://doi.org/10.1177/15579883261519950" target="_blank" rel="noopener">Associations of Male Gender Expressivity in Adolescence and Young Adulthood with Cardiovascular Health in Mid-Adulthood</a></h3>
+<p class="pub-authors">Glasser NJ, <span class="me">Jameson JC</span>, Kronish IM, Pollack HA, Allen NB, Parker JJ</p>
+<div class="pub-meta"><em>American Journal of Men’s Health</em>, 2026</div>
+</div>
+
+</article>
 
 <article class="pub-item">
 <div class="pub-body">
